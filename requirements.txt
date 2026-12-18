@@ -1,0 +1,9 @@
+tensorflow>=2.19,<2.21
+keras>=3.9,<4
+numpy
+pandas
+Pillow
+matplotlib
+nltk>=3.9
+tqdm
+jupyterlab

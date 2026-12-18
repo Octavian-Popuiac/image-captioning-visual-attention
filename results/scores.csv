@@ -1,0 +1,8 @@
+split,model,greedy_bleu4,beam3_bleu4,greedy_padding_percent
+validation,B,0.0613,0.0617,62.93
+validation,C,0.0513,0.0631,0
+validation,D,0.0636,0.0660,34.31
+validation,E,0.0567,0.0608,0
+test,A,0.0524,0.0589,
+test,B,0.0599,0.0673,
+test,D,,0.0747,
